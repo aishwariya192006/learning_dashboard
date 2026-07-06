@@ -1,0 +1,6 @@
+﻿[dotenv@17.3.1] injecting env (3) from .env -- tip: ΓÜÖ∩╕Å  suppress all logs with { quiet: true }
+--- PRODUCTION SEEDER STARTING ---
+≡ƒùæ∩╕Å Legacy records purged.
+Injecting 50 track entities...
+Γ£à 50 Scaler-level Tracks Generated.
+--- PRODUCTION INFRASTRUCTURE READY ---

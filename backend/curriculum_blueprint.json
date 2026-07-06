@@ -1,0 +1,46 @@
+{
+  "Full Stack": [
+    {
+      "track": "MERN Professional",
+      "modules": [
+        {
+          "title": "Module 1: MongoDB & Data Modeling",
+          "lessons": ["Schema Design & Aggregation", "Indexing & Performance", "Replica Sets & Sharding"]
+        },
+        {
+          "title": "Module 2: Express.js API Architecture",
+          "lessons": ["Middleware Mastery", "Error Handling & Logging", "JWT & Refresh Tokens"]
+        },
+        {
+          "title": "Module 3: React State & Context",
+          "lessons": ["Advanced Hooks (useReducer/useMemo)", "Context API for Global State", "Zustand vs Redux Toolkit"]
+        },
+        {
+          "title": "Module 4: Node.js Performance Scaling",
+          "lessons": ["Event Loop & Worker Threads", "Rate Limiting & Security", "Dockerizing MERN Apps"]
+        }
+      ]
+    },
+    {
+      "track": "Next.js 14 Master",
+      "modules": [
+        {
+          "title": "Module 1: App Router & Layouts",
+          "lessons": ["Nested Layouts & Parallel Routes", "Server Components vs Client Components", "Route Handlers (API Routes)"]
+        },
+        {
+          "title": "Module 2: Data Fetching & Caching",
+          "lessons": ["Server Actions for Form Handling", "Incremental Static Regeneration (ISR)", "Edge Runtime Exploration"]
+        },
+        {
+          "title": "Module 3: Styling & UI Construction",
+          "lessons": ["Tailwind CSS with Next.js", "Framermotion for Next.js Animations", "Shadcn UI Integration"]
+        },
+        {
+          "title": "Module 4: Deployment & Vercel Ops",
+          "lessons": ["Middleware & Edge Functions", "Performance Analytics & Core Web Vitals", "Next.js CI/CD Pipelines"]
+        }
+      ]
+    }
+  ]
+}
